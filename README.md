@@ -52,7 +52,6 @@ Sou **desenvolvedor front-end júnior** em transição de carreira, com cerca de
 | 🛣️ [Rota-Conecta](https://rota-conecta-omega.vercel.app) | Plataforma web, meu portfólio e projeto principal | React, Next.js |
 | 🛒 [react_project](https://github.com/Kaike19Almeida/react_project) | Simulação de lojinha feita com React | React, JavaScript |
 | 🎵 [quiz_project](https://github.com/Kaike19Almeida/quiz_project) | Quiz de música interativo | JavaScript, HTML, CSS |
-| 🛍️ [nextjs-commerce](https://github.com/Kaike19Almeida/nextjs-commerce) | Projeto de e-commerce com Next.js | Next.js, TypeScript |
 
 ---
 
