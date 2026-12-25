@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:2563EB&height=220&section=header&text=Kaike%20Almeida&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Front-End%20J%C3%BAnior&descAlignY=58&descSize=20" alt="Banner Kaike Almeida" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:2563EB&height=220&section=header&text=Kaike%20Almeida&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full-Stack%20J%C3%BAnior&descAlignY=58&descSize=20" alt="Banner Kaike Almeida" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Front-End+J%C3%BAnior;React+%E2%80%A2+Next.js+%E2%80%A2+JavaScript;Engenharia+de+Software+%E2%80%94+IFSP;Buscando+oportunidade+remota+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full-Stack+J%C3%BAnior;React+%E2%80%A2+Next.js+%E2%80%A2+JavaScript;Engenharia+de+Software+%E2%80%94+IFSP;Buscando+oportunidade+remota+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-rota--conecta-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://rota-conecta-omega.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaike%20Gabriel-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaike-gabriel-8728572a0/)
@@ -14,12 +14,12 @@
 
 ## 💜 Sobre mim
 
-Sou **desenvolvedor front-end júnior** em transição de carreira, com cerca de **1 ano de experiência prática** em JavaScript e React por meio de capacitação e projetos próprios.
+Sou **desenvolvedor full-stack júnior** em transição de carreira, com cerca de **1 ano de experiência prática** em JavaScript e React por meio de capacitação e projetos próprios.
 
 - 🎓 Cursando **Engenharia de Software no IFSP São Carlos** — previsão de conclusão em 2030
 - 🛠️ Técnico em **Desenvolvimento de Sistemas pela ETEC** — concluído em 2023
 - 📍 São Carlos, SP
-- 💼 Buscando oportunidade como **desenvolvedor front-end/React júnior**, preferencialmente remota
+- 💼 Buscando oportunidade como **desenvolvedor full-stack/React júnior**, preferencialmente remota
 - 🌱 Aprofundando React, Next.js e integração com APIs
 
 ---
